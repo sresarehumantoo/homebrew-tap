@@ -1,17 +1,17 @@
 class Dfinstall < Formula
   desc "Dotfiles installer and manager"
   homepage "https://github.com/sresarehumantoo/dotfiles"
-  version "3.0.3"
+  version "3.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/sresarehumantoo/dotfiles/releases/download/v3.0.3/dfinstall_3.0.3_darwin_arm64.tar.gz"
-      sha256 "da20c2e95e4c535f192e6dee821decb0be7ff0c4740f1f60a122923e865cbd80"
+      url "https://github.com/sresarehumantoo/dotfiles/releases/download/v3.1.0/dfinstall_3.1.0_darwin_arm64.tar.gz"
+      sha256 "e2b0d6d4badabc249a2d9853031f668c4e4bdf21ca704bb85ac3789bdb0a33bd"
     end
     on_intel do
-      url "https://github.com/sresarehumantoo/dotfiles/releases/download/v3.0.3/dfinstall_3.0.3_darwin_amd64.tar.gz"
-      sha256 "ccf90df851869525e711dee4bbb88ea406c861bf11a318be0228bb7d08391a7c"
+      url "https://github.com/sresarehumantoo/dotfiles/releases/download/v3.1.0/dfinstall_3.1.0_darwin_amd64.tar.gz"
+      sha256 "6ecb100dd9224b809da078fd77b478877a46c08e1843a66824bb4a2d93d6fba7"
     end
   end
 
@@ -19,18 +19,18 @@ class Dfinstall < Formula
     depends_on "git"
 
     on_arm do
-      url "https://github.com/sresarehumantoo/dotfiles/releases/download/v3.0.3/dfinstall_3.0.3_linux_arm64.tar.gz"
-      sha256 "f9f42e5e75c73def6f3c30926758ddfd4b8381548f218a521ecba9f5093d3a79"
+      url "https://github.com/sresarehumantoo/dotfiles/releases/download/v3.1.0/dfinstall_3.1.0_linux_arm64.tar.gz"
+      sha256 "5c6519ed9b5e155e46be18fcdeae8a6ae855d79c21721a103b820e7be8c82a73"
     end
     on_intel do
-      url "https://github.com/sresarehumantoo/dotfiles/releases/download/v3.0.3/dfinstall_3.0.3_linux_amd64.tar.gz"
-      sha256 "c4f1ffe5130e5755633d6af515c29c2ddf5278937f6e0f2a08cbb4e905b71878"
+      url "https://github.com/sresarehumantoo/dotfiles/releases/download/v3.1.0/dfinstall_3.1.0_linux_amd64.tar.gz"
+      sha256 "e594ed216830e1471a6ff37e7b3abdb4ed1c3e72258d7b957867d6b0694ff000"
     end
   end
 
   resource "content" do
-    url "https://github.com/sresarehumantoo/dotfiles/releases/download/v3.0.3/dfinstall-content_3.0.3.tar.gz"
-    sha256 "ff6eb11a03f2f50d968a80024f2d0cc299a18f116e4d76bb996fbda9cfe20879"
+    url "https://github.com/sresarehumantoo/dotfiles/releases/download/v3.1.0/dfinstall-content_3.1.0.tar.gz"
+    sha256 "17613e8cb6f4cfd9557b56eff44bbf1c745aa09cda8a49c8add5d9326671bc49"
   end
 
   def install
